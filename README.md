@@ -82,4 +82,4 @@ Python ≥ 3.10 with numpy, scipy, pandas, astropy, scikit-learn, matplotlib, jo
 
 This work uses public data from the Dark Energy Spectroscopic Instrument (DESI) Data Release 1. It was completed as the term project for AST7939 Machine Learning in Astronomy at the University of Florida, Spring 2026.
 
-© 2026 James R. Watt. All rights reserved.
+© 2026 James R. Watt. Released under the MIT License.
