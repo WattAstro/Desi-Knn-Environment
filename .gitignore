@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+*.fits
+*.fits.tmp
+*.npy
+*.joblib
+*.csv
+
+spectra/
+reduced*/
+env/
+gbr/
+figures/

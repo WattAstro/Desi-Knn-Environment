@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+astropy
+scikit-learn
+matplotlib
+joblib
+requests
+tqdm
